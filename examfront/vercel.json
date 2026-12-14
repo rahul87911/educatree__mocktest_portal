@@ -1,0 +1,5 @@
+{
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist/examfront",
+  "rewrites": [{ "source": "/(.*)", "destination": "/index.html" }]
+}
